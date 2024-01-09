@@ -18,10 +18,12 @@
           @click="openModal('../assets/01/Image-03.jpg')"
         />
       </div>
-      <div class="flex-col-3 pl-5 justify-content max-w-[360px]">
-        <h1>ANSWER YOUR BODY'S NEEDS</h1>
+      <div
+        class="article flex-col-3 pl-5 justify-content max-w-[360px] leading-8"
+      >
+        <h1 class="title">ANSWER YOUR BODY'S NEEDS</h1>
         <hr class="w-auto h-[0.5px] bg-white border-0 md:my-2" />
-        <p class="justify-evenly text-balance pt-5">
+        <p class="justify-evenly text-balance pt-5 description text-gray-300">
           The way ingredients are sourced affects the way we nourish our bodies.
           Author Mark Schatzer believes our body naturally develops an appetite
           for foods and nutrients in needs to be healthy, but that artificial
@@ -29,8 +31,8 @@
           on high-quality ingredients and being mindful as your appetite guides
           you to consume according to your body's needs.
         </p>
-        <h3 class="pt-5 text-red-700">BE MINDFUL</h3>
-        <p class="justify-evenly text-pretty pt-5">
+        <h3 class="pt-5 text-red-700 sub-title font-extrabold">BE MINDFUL</h3>
+        <p class="justify-evenly text-pretty font-extrabold pt-2">
           Sourcing local or organic food is a good way to start being more
           mindful about what you're cooking and eating.
         </p>
@@ -69,4 +71,16 @@ const closeModal = () => {
 };
 </script>
 
-<style lang="scss" scoped></style>
+<style lang="scss" scoped>
+.article {
+  .title {
+    font-size: 22px;
+  }
+  .description {
+    font-size: 16px;
+  }
+  .subtitle {
+    font-size: 18px;
+  }
+}
+</style>

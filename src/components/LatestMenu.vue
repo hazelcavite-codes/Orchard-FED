@@ -1,6 +1,8 @@
 <template>
-  <div class="sm:flex md:w-[1400px]">
-    <h1 class="mx-auto mt-[230px]">ALL THE LATEST FROM AEG</h1>
+  <div class="sm:flex md:w-[1400px] latest p-5">
+    <h1 class="mx-auto mt-[200px] title md:px-auto pl-5">
+      ALL THE LATEST FROM AEG
+    </h1>
   </div>
   <div class="sm:flex p-5">
     <div class="md:flex sm:flex-shrink-0 px-auto">
@@ -16,18 +18,20 @@
           />
         </template>
         <template #title>
-          <h1 class="pt-5 text-wrap">
+          <h1 class="pt-5 text-wrap subtitle font-extrabold">
             {{ menu.title }}
           </h1>
         </template>
         <template #description>
-          <p class="py-3 text-wrap text-pretty">
+          <p class="py-3 text-wrap text-pretty text-gray-300 tracking-wide">
             {{ menu.description }}
           </p>
         </template>
         <template #moreLink>
-          <a :href="menu.url" class="text-white border-b-2 border-red-700"
-            >Read More</a
+          <a
+            :href="menu.url"
+            class="text-white border-b-2 border-red-700 font-extrabold"
+            >READ MORE</a
           >
         </template>
       </Article>
@@ -75,4 +79,13 @@ onMounted(() => {
 });
 </script>
 
-<style lang="scss" scoped></style>
+<style lang="scss" scoped>
+.latest {
+  .title {
+    font-size: 40px;
+  }
+  .subtitle {
+    font-size: 30px;
+  }
+}
+</style>

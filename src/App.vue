@@ -1,6 +1,6 @@
 <template>
   <main>
-    <Home class="my-[130px]" />
+    <Home class="my-[130px] font-sans text-white" />
   </main>
 </template>
 
@@ -9,6 +9,11 @@ import Home from "./components/Home.vue";
 </script>
 
 <style scoped>
+@font-face {
+  font-family: "OpenSans";
+  src: local("OpenSans"),
+    url(./assets/fonts/OpenSans/OpenSans-Light.ttf) format("truetype");
+}
 header {
   line-height: 1.5;
 }
