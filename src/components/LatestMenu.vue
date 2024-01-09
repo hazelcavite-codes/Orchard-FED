@@ -12,6 +12,7 @@
           <img
             :src="getImageUrl(menu.thumbnail)"
             class="md:w-[380px] md:h-[287px] rounded"
+            @click="openModal(menu.thumbnail)"
           />
         </template>
         <template #title>
@@ -30,11 +31,23 @@
       </Article>
     </div>
   </div>
+  <ImageModal
+    :modalStatus="modalStatus"
+    @openModal="openModal"
+    @closeModal="closeModal"
+  >
+    <template #content>
+      <img :src="getImageUrl(selectedImg)" class="w-full" />
+    </template>
+  </ImageModal>
 </template>
 
 <script setup>
-import { onMounted } from "vue";
+import { onMounted, ref } from "vue";
 import Article from "./Article.vue";
+import ImageModal from "./Modal.vue";
+const modalStatus = ref(false);
+const selectedImg = ref(null);
 const props = defineProps({
   menuData: {
     type: Array,
@@ -47,6 +60,13 @@ const getImageUrl = (imgUrl) => {
     url = `../assets/empty-img-placeholder.jpg`;
   }
   return new URL(`${url}`, import.meta.url).href;
+};
+const openModal = (thumbnail) => {
+  modalStatus.value = true;
+  selectedImg.value = thumbnail;
+};
+const closeModal = () => {
+  modalStatus.value = false;
 };
 onMounted(() => {
   console.log("menuData", props.menuData);
