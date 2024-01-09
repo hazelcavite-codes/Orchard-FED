@@ -29,12 +29,12 @@ npm run dev
 npm run build
 ```
 
-### CODING DECISIONS MADE
+## CODING DECISIONS MADE
 
-#### Technology Stacks
+### Technology Stacks
 I decided to use Vue 3, TailwindCSS, Vite because this is what I'm most comfortable at the moment and this tech stack is very fresh to me.
 
-#### Reusable Components
+### Reusable Components
     1. Article.vue
         I specifically created a separate component for this one because I noticed that in the design, the format for the articles look exactly the same so I decided to create a reusable component for this one, traverse through the list of data and dynamically
         place the data to the component using named slots.
@@ -42,7 +42,7 @@ I decided to use Vue 3, TailwindCSS, Vite because this is what I'm most comforta
         I decided to create a reusable component for this because I can see that a lot of images use this feature and thought it would
         be more efficient to just call this component using named slots as well.
 
-#### Directory Structure
+### Directory Structure
     1. Fonts = assets/fonts
     2. Images = assets/img
     3. Styles = assets/
