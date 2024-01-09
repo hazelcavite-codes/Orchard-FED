@@ -1,4 +1,7 @@
 <template>
+  <div class="sm:flex md:w-[1400px]">
+    <h1 class="mx-auto">ALL THE LATEST FROM AEG</h1>
+  </div>
   <div class="sm:flex p-5">
     <div class="md:flex sm:flex-shrink-0 px-auto">
       <Article
@@ -6,7 +9,10 @@
         class="flex-col max-w-[420px] p-5"
       >
         <template #thumbnail>
-          <img :src="getImageUrl(menu.thumbnail)" class="w-[380px] h-[287px] rounded" />
+          <img
+            :src="getImageUrl(menu.thumbnail)"
+            class="md:w-[380px] md:h-[287px] rounded"
+          />
         </template>
         <template #title>
           <h1 class="pt-5 text-wrap">

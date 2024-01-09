@@ -11,7 +11,7 @@ import LatestMenu from "./LatestMenu.vue";
 
 const menuData = [
   {
-    thumbnail: "",
+    thumbnail: "../assets/02/Image-01.jpg",
     title: `Summer Lunch Menu By Mark Best`,
     description: `AEG ambassador Mark Best's summer eats are guaranteed to help you make the most of the warmer weather and entertaining at home.`,
     url: "#",
