@@ -11,7 +11,7 @@
         <template #thumbnail>
           <img
             :src="getImageUrl(menu.thumbnail)"
-            class="md:w-[380px] md:h-[287px] rounded"
+            class="md:w-[380px] md:h-[287px] rounded overflow-hidden bg-fixed opacity-70 duration-300 hover:border-b-4 hover:border-red-700 hover:opacity-100 delay-150"
             @click="openModal(menu.thumbnail)"
           />
         </template>
@@ -26,7 +26,9 @@
           </p>
         </template>
         <template #moreLink>
-          <a :href="menu.url">Read More</a>
+          <a :href="menu.url" class="text-white border-b-2 border-red-700"
+            >Read More</a
+          >
         </template>
       </Article>
     </div>

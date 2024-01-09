@@ -3,18 +3,18 @@
     <div class="md:flex sm:flex-shrink-0 p-5">
       <img
         src="../assets/01/Image-01.jpg"
-        class="pl-5 pb-5 rounded"
+        class="pl-5 pb-5 rounded transition transition-opacity ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 overflow-hidden bg-fixed opacity-70 duration-300 ease-in-out hover:opacity-100"
         @click="openModal('../assets/01/Image-01.jpg')"
       />
       <div class="flex flex-col pl-5">
         <img
           src="../assets/01/Image-02.jpg"
-          class="rounded"
+          class="rounded transition transition-opacity ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 overflow-hidden bg-fixed opacity-70 duration-300 ease-in-out hover:opacity-100"
           @click="openModal('../assets/01/Image-02.jpg')"
         />
         <img
           src="../assets/01/Image-03.jpg"
-          class="pt-5 pb-5 rounded"
+          class="pt-5 pb-5 rounded transition transition-opacity ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 overflow-hidden bg-fixed opacity-70 duration-300 ease-in-out hover:opacity-100"
           @click="openModal('../assets/01/Image-03.jpg')"
         />
       </div>
