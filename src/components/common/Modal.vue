@@ -42,7 +42,6 @@
 </template>
 
 <script setup>
-import { onMounted } from "vue";
 import {
   Dialog,
   DialogPanel,
