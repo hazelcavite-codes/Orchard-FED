@@ -63,7 +63,7 @@ const props = defineProps({
 const getImageUrl = (imgUrl) => {
   let url = imgUrl;
   if (!imgUrl) {
-    url = `../assets/empty-img-placeholder.jpg`;
+    url = `../assets/img/empty-img-placeholder.jpg`;
   }
   return new URL(`${url}`, import.meta.url).href;
 };

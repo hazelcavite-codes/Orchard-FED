@@ -2,20 +2,20 @@
   <div class="sm:flex">
     <div class="md:flex sm:flex-shrink-0 p-5">
       <img
-        src="../assets/01/Image-01.jpg"
+        src="../assets/img/01/Image-01.jpg"
         class="pl-5 pb-5 rounded transition transition-opacity ease-in-out delay-300 hover:-translate-y-1 hover:scale-110 duration-500 overflow-hidden bg-fixed opacity-70 duration-500 ease-in-out hover:opacity-100"
-        @click="openModal('../assets/01/Image-01.jpg')"
+        @click="openModal('../assets/img/01/Image-01.jpg')"
       />
       <div class="flex flex-col pl-5">
         <img
-          src="../assets/01/Image-02.jpg"
+          src="../assets/img/01/Image-02.jpg"
           class="rounded transition transition-opacity ease-in-out delay-300 hover:-translate-y-1 hover:scale-110 duration-500 overflow-hidden bg-fixed opacity-70 duration-500 ease-in-out hover:opacity-100"
-          @click="openModal('../assets/01/Image-02.jpg')"
+          @click="openModal('../assets/img/01/Image-02.jpg')"
         />
         <img
-          src="../assets/01/Image-03.jpg"
+          src="../assets/img/01/Image-03.jpg"
           class="pt-5 pb-5 rounded transition transition-opacity ease-in-out delay-300 hover:-translate-y-1 hover:scale-110 duration-500 overflow-hidden bg-fixed opacity-70 duration-500 ease-in-out hover:opacity-100"
-          @click="openModal('../assets/01/Image-03.jpg')"
+          @click="openModal('../assets/img/01/Image-03.jpg')"
         />
       </div>
       <div
@@ -58,7 +58,7 @@ const selectedImg = ref(null);
 const getImageUrl = (imgUrl) => {
   let url = imgUrl;
   if (!imgUrl) {
-    url = `../assets/empty-img-placeholder.jpg`;
+    url = `../assets/img/empty-img-placeholder.jpg`;
   }
   return new URL(`${url}`, import.meta.url).href;
 };
