@@ -65,6 +65,7 @@ const getImageUrl = (imgUrl) => {
 const openModal = (thumbnail) => {
   modalStatus.value = true;
   selectedImg.value = thumbnail;
+  console.log(`You clicked the image '${thumbnail}'!`)
 };
 const closeModal = () => {
   modalStatus.value = false;

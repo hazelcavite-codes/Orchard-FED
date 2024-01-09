@@ -42,11 +42,10 @@
 </template>
 
 <script setup>
-import { onMounted, ref } from "vue";
+import { onMounted } from "vue";
 import {
   Dialog,
   DialogPanel,
-  DialogTitle,
   TransitionChild,
   TransitionRoot,
 } from "@headlessui/vue";
@@ -58,9 +57,6 @@ const props = defineProps({
   },
 });
 const emit = defineEmits(["openModal", "closeModal"]);
-onMounted(() => {
-  console.log(props.modalStatus);
-});
 </script>
 
 <style lang="scss" scoped></style>

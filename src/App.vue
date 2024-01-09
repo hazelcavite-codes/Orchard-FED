@@ -1,6 +1,6 @@
 <template>
   <main>
-    <Home class="my-[130px] font-sans text-white" />
+    <Home class="my-[130px] font-sans text-white scroll-smooth" />
   </main>
 </template>
 
