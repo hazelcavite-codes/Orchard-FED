@@ -31,7 +31,7 @@ npm run build
 ## CODING DECISIONS MADE
 
 ### Technology Stacks
-I decided to use Vue 3, TailwindCSS, Vite and SASS because this is what I'm most comfortable at the moment and this tech stack is very fresh to me.
+I decided to use Vue 3, TailwindCSS, Vite because this is what I'm most comfortable at the moment and this tech stack is very fresh to me.
 
 ### Reusable Components
     1. Article.vue
