@@ -19,7 +19,7 @@ const menuData = [
   {
     thumbnail: "../assets/02/Image-02.jpg",
     title: `A Traditional Christmas Eve, Mark Best Style`,
-    description: `One of Australia's best chefs and AEG ambassador, Mark Best, shares his favourite Christmas Eve menu which is sure to impress your guests`,
+    description: `One of Australia's best chefs and AEG ambassador, Mark Best, shares his favourite Christmas Eve menu which is sure to impress your guests.`,
     url: "#readmore2",
   },
   {

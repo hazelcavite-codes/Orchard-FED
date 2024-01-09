@@ -21,9 +21,9 @@
       <div
         class="article flex-col-3 pl-5 justify-content max-w-[360px] leading-8"
       >
-        <h1 class="title">ANSWER YOUR BODY'S NEEDS</h1>
+        <h1 class="title text-[22px]">ANSWER YOUR BODY'S NEEDS</h1>
         <hr class="w-auto h-[0.5px] bg-white border-0 md:my-2" />
-        <p class="justify-evenly text-balance pt-5 description text-gray-300">
+        <p class="justify-evenly text-balance pt-5 text-[16px] text-gray-300">
           The way ingredients are sourced affects the way we nourish our bodies.
           Author Mark Schatzer believes our body naturally develops an appetite
           for foods and nutrients in needs to be healthy, but that artificial
@@ -31,7 +31,7 @@
           on high-quality ingredients and being mindful as your appetite guides
           you to consume according to your body's needs.
         </p>
-        <h3 class="pt-5 text-red-700 sub-title font-extrabold">BE MINDFUL</h3>
+        <h3 class="pt-5 text-red-600 font-extrabold">BE MINDFUL</h3>
         <p class="justify-evenly text-pretty font-extrabold pt-2">
           Sourcing local or organic food is a good way to start being more
           mindful about what you're cooking and eating.
@@ -52,7 +52,7 @@
 
 <script setup>
 import { ref } from "vue";
-import ImageModal from "./Modal.vue";
+import ImageModal from "./common/Modal.vue";
 const modalStatus = ref(false);
 const selectedImg = ref(null);
 const getImageUrl = (imgUrl) => {
@@ -71,16 +71,4 @@ const closeModal = () => {
 };
 </script>
 
-<style lang="scss" scoped>
-.article {
-  .title {
-    font-size: 22px;
-  }
-  .description {
-    font-size: 16px;
-  }
-  .subtitle {
-    font-size: 18px;
-  }
-}
-</style>
+<style lang="scss" scoped></style>
