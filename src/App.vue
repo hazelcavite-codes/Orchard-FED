@@ -1,6 +1,6 @@
 <template>
   <main>
-    <Home />
+    <Home class="my-[130px]" />
   </main>
 </template>
 

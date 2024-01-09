@@ -1,6 +1,6 @@
 <template>
   <div class="sm:flex md:w-[1400px]">
-    <h1 class="mx-auto">ALL THE LATEST FROM AEG</h1>
+    <h1 class="mx-auto mt-[230px]">ALL THE LATEST FROM AEG</h1>
   </div>
   <div class="sm:flex p-5">
     <div class="md:flex sm:flex-shrink-0 px-auto">
@@ -11,7 +11,7 @@
         <template #thumbnail>
           <img
             :src="getImageUrl(menu.thumbnail)"
-            class="md:w-[380px] md:h-[287px] rounded overflow-hidden bg-fixed opacity-70 duration-300 hover:border-b-4 hover:border-red-700 hover:opacity-100 delay-150"
+            class="md:w-[380px] md:h-[287px] rounded overflow-hidden bg-fixed opacity-70 duration-500 hover:border-b-4 hover:border-red-700 hover:opacity-100 delay-300"
             @click="openModal(menu.thumbnail)"
           />
         </template>
