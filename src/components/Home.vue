@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="container sm:flex pr-3">
     <BodyNeeds />
     <LatestMenu />
   </div>
