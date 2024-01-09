@@ -1,10 +1,10 @@
 <template>
   <div class="sm:flex">
     <div class="md:flex sm:flex-shrink-0 p-5">
-      <img src="../assets/01/Image-01.jpg" class="pl-5 pb-5" />
+      <img src="../assets/01/Image-01.jpg" class="pl-5 pb-5 rounded" />
       <div class="flex flex-col pl-5">
-        <img src="../assets/01/Image-02.jpg" />
-        <img src="../assets/01/Image-03.jpg" class="pt-5 pb-5" />
+        <img src="../assets/01/Image-02.jpg" class="rounded" />
+        <img src="../assets/01/Image-03.jpg" class="pt-5 pb-5 rounded" />
       </div>
       <div class="flex-col-3 pl-5 justify-content max-w-[360px]">
         <h1>ANSWER YOUR BODY'S NEEDS</h1>

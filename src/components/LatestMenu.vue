@@ -6,7 +6,7 @@
         class="flex-col max-w-[420px] p-5"
       >
         <template #thumbnail>
-          <img :src="getImageUrl(menu.thumbnail)" />
+          <img :src="getImageUrl(menu.thumbnail)" class="w-[380px] h-[287px] rounded" />
         </template>
         <template #title>
           <h1 class="pt-5 text-wrap">
@@ -36,7 +36,11 @@ const props = defineProps({
   },
 });
 const getImageUrl = (imgUrl) => {
-  return new URL(`${imgUrl}`, import.meta.url).href;
+  let url = imgUrl;
+  if (!imgUrl) {
+    url = `../assets/empty-img-placeholder.jpg`;
+  }
+  return new URL(`${url}`, import.meta.url).href;
 };
 onMounted(() => {
   console.log("menuData", props.menuData);
