@@ -1,10 +1,22 @@
 <template>
   <div class="sm:flex">
     <div class="md:flex sm:flex-shrink-0 p-5">
-      <img src="../assets/01/Image-01.jpg" class="pl-5 pb-5 rounded" />
+      <img
+        src="../assets/01/Image-01.jpg"
+        class="pl-5 pb-5 rounded"
+        @click="openModal('../assets/01/Image-01.jpg')"
+      />
       <div class="flex flex-col pl-5">
-        <img src="../assets/01/Image-02.jpg" class="rounded" />
-        <img src="../assets/01/Image-03.jpg" class="pt-5 pb-5 rounded" />
+        <img
+          src="../assets/01/Image-02.jpg"
+          class="rounded"
+          @click="openModal('../assets/01/Image-02.jpg')"
+        />
+        <img
+          src="../assets/01/Image-03.jpg"
+          class="pt-5 pb-5 rounded"
+          @click="openModal('../assets/01/Image-03.jpg')"
+        />
       </div>
       <div class="flex-col-3 pl-5 justify-content max-w-[360px]">
         <h1>ANSWER YOUR BODY'S NEEDS</h1>
@@ -25,8 +37,36 @@
       </div>
     </div>
   </div>
+  <ImageModal
+    :modalStatus="modalStatus"
+    @openModal="openModal"
+    @closeModal="closeModal"
+  >
+    <template #content>
+      <img :src="getImageUrl(selectedImg)" class="w-full" />
+    </template>
+  </ImageModal>
 </template>
 
-<script setup></script>
+<script setup>
+import { ref } from "vue";
+import ImageModal from "./Modal.vue";
+const modalStatus = ref(false);
+const selectedImg = ref(null);
+const getImageUrl = (imgUrl) => {
+  let url = imgUrl;
+  if (!imgUrl) {
+    url = `../assets/empty-img-placeholder.jpg`;
+  }
+  return new URL(`${url}`, import.meta.url).href;
+};
+const openModal = (thumbnail) => {
+  modalStatus.value = true;
+  selectedImg.value = thumbnail;
+};
+const closeModal = () => {
+  modalStatus.value = false;
+};
+</script>
 
 <style lang="scss" scoped></style>
