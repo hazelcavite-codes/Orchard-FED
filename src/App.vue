@@ -1,29 +1,19 @@
-<script setup>
-import HelloWorld from "./components/HelloWorld.vue";
-import TheWelcome from "./components/TheWelcome.vue";
-</script>
-
 <template>
-  <header>
-    <img
-      alt="Vue logo"
-      class="logo"
-      src="./assets/logo.svg"
-      width="125"
-      height="125"
-    />
-
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
-  </header>
-
   <main>
-    <TheWelcome />
+    <Home class="my-[130px] font-sans text-white scroll-smooth" />
   </main>
 </template>
 
+<script setup>
+import Home from "./components/Home.vue";
+</script>
+
 <style scoped>
+@font-face {
+  font-family: "OpenSans";
+  src: local("OpenSans"),
+    url(./assets/fonts/OpenSans/OpenSans-Light.ttf) format("truetype");
+}
 header {
   line-height: 1.5;
 }
